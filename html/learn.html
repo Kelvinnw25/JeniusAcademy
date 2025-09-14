@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Website Template</title>
+		<link rel="stylesheet" href="/css/styles.css" />
+		<link rel="stylesheet" href="/css/learn.css" />
+	</head>
+	<body>
+		<header>
+			<div class="logo">
+				<img src="/static_asset/Jenius.png" alt="" />
+			</div>
+			<nav>
+				<ul class="nav-links">
+					<li><a href="/index.html">Home</a></li>
+					<li><a href="/html/subscribe.html">Subscription</a></li>
+					<li><a href="/html/testimony.html">Testimony</a></li>
+					<li><a href="/html/learn.html">Learn</a></li>
+					<li class="mobile-auth">
+						<a href="/html/login.html">Login</a>
+					</li>
+					<li class="mobile-auth">
+						<a href="/html/signup.html">Signup</a>
+					</li>
+				</ul>
+			</nav>
+			<div class="auth-links">
+				<a href="/html/login.html">Sign In</a>
+				<a href="/html/signup.html">Sign Up</a>
+			</div>
+			<div class="hamburger-menu" onclick="toggleMenu()">&#9776;</div>
+		</header>
+		<main>
+			<div class="container">
+				<h1 class="page-title">Courses</h1>
+				<div class="courses">
+					<div
+						class="course"
+						onclick="openModal('https://www.youtube.com/embed/068rdc75mHM?si=5TR45WyYPjGh_Yip')"
+					>
+						<img
+							src="/static_asset/Albert_Einstein.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Quantum Physics: Exploring the Subatomic
+									World
+								</h1>
+								<p class="teacher">
+									Albert Einstein, Ph.D., D.Sc., Nobel
+									Laureate
+								</p>
+								<div class="rate">
+									<span class="time">⌛ 02:13:55</span>
+									<span class="time">⭐⭐⭐⭐⭐ (4.6k)</span>
+								</div>
+							</div>
+						</div>
+						<div class="premium">👑 PREMIUM</div>
+					</div>
+					<div class="course">
+						<img
+							src="/static_asset/Galileo_Galilei.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Classical Mechanics: Fundamental Principles
+									of Motion
+								</h1>
+								<p class="teacher">
+									Galileo Galilei, Ph.D., FRS
+								</p>
+								<div class="rate">
+									<span class="time">⌛ 01:37:12</span>
+									<span class="time">⭐⭐⭐⭐⭐ (2.3k)</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="pro">🏅 PRO</div>
+					</div>
+					<div class="course">
+						<img
+							src="/static_asset/Nikola_Tesla.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Electromechanical Oscillators: Design and
+									Function
+								</h1>
+								<p class="teacher">
+									Nikola Tesla, D.Sc., LL.D., IEEE Fellow
+								</p>
+								<div class="rate">
+									<span class="time">⌛ 01:33:32</span>
+									<span class="time">⭐⭐⭐⭐⭐ (4.1k)</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="plus">⭐ PLUS</div>
+					</div>
+					<div class="course">
+						<img
+							src="/static_asset/Stephen_Hawking.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Quantum Mechanics and Gravity: Bridging the
+									Gap
+								</h1>
+								<p class="teacher">
+									Stephen Hawking, CH, CBE, FRS, FRSA
+								</p>
+								<div class="rate">
+									<span class="time">⌛ 03:11:47</span>
+									<span class="time">⭐⭐⭐⭐⭐ (5.3k)</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="plus">⭐ PLUS</div>
+					</div>
+					<div class="course">
+						<img
+							src="/static_asset/Leonardo_Da_Vinci.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Art and Anatomy: Exploring the Human Form
+								</h1>
+								<p class="teacher">Leonardo da Vinci, OMRI</p>
+								<div class="rate">
+									<span class="time">⌛ 03:49:22</span>
+									<span class="time">⭐⭐⭐⭐⭐ (2.1k)</span>
+								</div>
+							</div>
+						</div>
+
+						<div class="pro">🏅 PRO</div>
+					</div>
+					<div class="course">
+						<img
+							src="/static_asset/Isaac_Newton.jpeg"
+							class="thumbnail"
+							alt=""
+							srcset=""
+						/>
+						<div class="titles">
+							<div>
+								<h1 class="title">
+									Newton's Contributions to Algebra and
+									Geometry
+								</h1>
+								<p class="teacher">Sir Isaac Newton, PRS</p>
+								<div class="rate">
+									<span class="time">⌛ 02:36:57</span>
+									<span class="time">⭐⭐⭐⭐⭐ (3.6k)</span>
+								</div>
+							</div>
+						</div>
+						<div class="premium">👑 PREMIUM</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer>
+			<div class="footer-content">
+				<div class="col">
+					<img
+						src="/static_asset/Jenius.png"
+						class="col-img"
+						alt=""
+					/>
+					<h4>Jenius Academy</h4>
+					<span
+						>Jl. Raya Kb. Jeruk No.27, RT.1/RW.9, Kemanggisan, Kec.
+						Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota
+						Jakarta 11530</span
+					>
+				</div>
+				<div class="col">
+					<img src=/static_asset/gambar2.png class="footpic" />
+				</div>
+				<div class="col">
+					<div class="row">
+						<h2>Contact us</h2>
+					</div>
+
+					<p>jeniusacademy@gmail.com</p>
+					<p>082123921688</p>
+					<h4 class="margin30">Try Jenius Academy app for free!</h4>
+					<img
+						src="/static_asset/apstor gplay.png"
+						class="appstore"
+						alt=""
+					/>
+				</div>
+			</div>
+			<div class="footer-content copyright">
+				<span> Copyright © 2024 Kelvin Nathanael Witarsa</span>
+			</div>
+		</footer>
+		<div id="courseModal" class="modal">
+			<div class="modal-content">
+				<span class="close">&times;</span>
+				<iframe
+					id="video"
+					width="800"
+					height="450"
+					src=""
+					frameborder="0"
+					allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+					allowfullscreen
+				></iframe>
+			</div>
+		</div>
+
+		<script src="js/index.js"></script>
+		<script src="js/learn.js"></script>
+	</body>
+</html>

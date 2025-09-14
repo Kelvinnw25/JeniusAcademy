@@ -1,0 +1,100 @@
+main {
+	background-color: GREY;
+	width: auto;
+	display: flex;
+	height: auto;
+	justify-content: center;
+}
+
+.container {
+	width: 100%;
+	height: auto;
+	padding: 10px 10px;
+	display: flex;
+	justify-content: center;
+	display: flex;
+}
+
+.col-con {
+	background-color: antiquewhite;
+	display: flex;
+	margin: 0px 5px;
+	width: 500px;
+	height: auto;
+	border-radius: 1%;
+}
+
+.col-con .col-img {
+	width: 100%;
+	align-self: center;
+}
+
+.form-container {
+	padding: 70px 50px;
+	width: 100%;
+	border-radius: 5px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+}
+
+.form-title {
+	margin-bottom: 10px;
+}
+
+.form-group {
+	margin-bottom: 7px;
+}
+
+label {
+	display: block;
+	font-size: 15px;
+	margin-bottom: 1px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="phonenumber"],
+select {
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	box-sizing: border-box;
+}
+
+input[type="radio"] {
+	margin-right: 5px;
+}
+
+input[type="submit"] {
+	background-color: #4caf50;
+	color: white;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 3px;
+	cursor: pointer;
+	margin: 10px 0px;
+}
+
+input[type="submit"]:hover {
+	background-color: #45a049;
+}
+
+input::placeholder {
+	font-size: 10px;
+}
+
+.margin30 {
+	margin-top: 30px;
+}
+
+.create {
+	display: flex;
+	align-items: flex-end;
+	justify-content: flex-end;
+	margin: 0;
+	padding: 0;
+}

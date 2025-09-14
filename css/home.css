@@ -1,0 +1,156 @@
+@keyframes premiumGlow {
+	0% {
+		box-shadow: 0 0 10px violet;
+	}
+	12.5% {
+		box-shadow: 0 0 12.5px violet;
+	}
+	25% {
+		box-shadow: 0 0 15px violet;
+	}
+	37.5% {
+		box-shadow: 0 0 17.5px violet;
+	}
+	50% {
+		box-shadow: 0 0 20px violet;
+	}
+	62.5% {
+		box-shadow: 0 0 17.5px violet;
+	}
+	75% {
+		box-shadow: 0 0 15px violet;
+	}
+	87.5% {
+		box-shadow: 0 0 12.5px violet;
+	}
+	100% {
+		box-shadow: 0 0 10px violet;
+	}
+}
+
+.container {
+	display: flex;
+	width: 100%;
+	background-color: white;
+	height: auto;
+	padding: 50px;
+	flex-direction: column;
+	box-sizing: border-box;
+}
+
+.top-banner {
+	padding: 100px;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: aliceblue;
+	box-sizing: border-box;
+}
+
+.top-banner img {
+	width: 300px;
+	margin-left: 30px;
+}
+
+.top-banner .title {
+	font-size: 3rem;
+}
+
+.qna {
+	margin: 20px 0px;
+	display: flex;
+	width: 100%;
+	justify-content: center;
+	flex-direction: column;
+	background-color: #f9f9f9;
+	border-radius: 10px;
+	box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+	padding: 50px 20px;
+	box-sizing: border-box;
+	align-items: center;
+	line-height: 1.6;
+}
+
+.qna {
+	text-align: center;
+	font-size: 24px;
+	color: #333;
+} 
+
+.title {
+	text-align: justify;
+	font-size: 24px;
+	color: #333;
+	font-weight: bold;
+}
+
+.qna .content {
+	margin-top: 20px;
+	max-width: 750px;
+	width: 100%;
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	padding: 0 20px;
+}
+
+.qna .question {
+	font-weight: bold;
+	color: #007bff;
+}
+
+.qna .answer {
+	margin-top: 10px;
+	color: #555;
+}
+
+.counters {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+	align-self: center;
+	justify-content: space-around;
+	box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+	padding: 50px 20px;
+	background-color: #f9f9f9;
+	box-sizing: border-box;
+	margin: 20px 0;
+}
+
+.count {
+	margin: 10px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.plus {
+	padding: 0 5px;
+	margin: 0px 5px;
+	background-color: lightblue;
+}
+
+.pro {
+	padding: 0 5px;
+	margin: 0px 5px;
+	background-color: gold;
+}
+
+.premium {
+	padding: 0 5px;
+	margin: 0px 5px;
+	background-color: violet;
+	color: white;
+	animation: premiumGlow 1s infinite alternate;
+}
+
+.type {
+	display: flex;
+	flex-direction: row;
+}
+
+.margin30 {
+	margin-top: 30px;
+}

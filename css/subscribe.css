@@ -1,0 +1,158 @@
+@keyframes premiumGlow {
+	0% {
+		box-shadow: 0 0 10px violet;
+	}
+	12.5% {
+		box-shadow: 0 0 12.5px violet;
+	}
+	25% {
+		box-shadow: 0 0 15px violet;
+	}
+	37.5% {
+		box-shadow: 0 0 17.5px violet;
+	}
+	50% {
+		box-shadow: 0 0 20px violet;
+	}
+	62.5% {
+		box-shadow: 0 0 17.5px violet;
+	}
+	75% {
+		box-shadow: 0 0 15px violet;
+	}
+	87.5% {
+		box-shadow: 0 0 12.5px violet;
+	}
+	100% {
+		box-shadow: 0 0 10px violet;
+	}
+}
+
+.container {
+	width: 100%;
+	height: auto;
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	overflow-x: hidden;
+}
+
+.banner {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	background-color: aquamarine;
+	text-align: center;
+}
+
+.content {
+	width: 100%;
+	margin: 20px 0;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	padding: 0 10%;
+	box-sizing: border-box;
+}
+
+.subscription {
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+	padding: 20px;
+	margin: 20px 10px;
+	border: 1px solid grey;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s ease;
+}
+
+.subscription:hover {
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+	transform: translateY(-10px);
+}
+
+.title {
+	text-align: center;
+	font-size: 1.5em;
+	font-weight: bold;
+	color: #333;
+	width: auto;
+}
+
+.premium-title {
+	color: white;
+	padding: 5px 5px;
+	margin: 0px 5px;
+	background-color: violet;
+	color: white;
+	animation: premiumGlow 1s infinite alternate;
+}
+
+.pro-title {
+	padding: 5px 5px;
+	margin: 0px 5px;
+	background-color: gold;
+}
+
+.plus-title {
+	padding: 5px 5px;
+	margin: 0px 5px;
+	background-color: lightblue;
+}
+
+.feature-item {
+	display: flex;
+	align-items: center;
+	margin-bottom: 10px;
+	font-size: 1em;
+	color: #666;
+}
+
+.check {
+	color: #8cc63f;
+	margin-right: 10px;
+}
+
+.price {
+	font-size: 3rem;
+	text-align: center;
+	margin: 50px;
+	color: #333;
+	font-weight: bold;
+}
+
+.premium {
+	border: 1px solid violet;
+	background-color: rgba(252, 165, 255, 0.2);
+	transition: all 0.3s ease;
+	border-image: linear-gradient(
+			90.4deg,
+			rgb(248, 52, 246) 0.6%,
+			rgb(152, 38, 252) 90%
+		)
+		30;
+	border-radius: 10px;
+	border-width: 10px;
+	border-style: solid;
+	animation: premiumGlow 1s infinite alternate;
+}
+
+@media (max-width: 600px) {
+	.content {
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+	.content {
+		flex-wrap: wrap;
+	}
+}
+
+.margin30 {
+	margin-top: 30px;
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Website Template</title>
+		<link rel="stylesheet" href="/css/styles.css" />
+		<link rel="stylesheet" href="/css/signup.css" />
+	</head>
+	<body>
+		<header>
+			<div class="logo">
+				<img src="/static_asset/Jenius.png" alt="" />
+			</div>
+			<nav>
+				<ul class="nav-links">
+					<li><a href="/index.html">Home</a></li>
+					<li><a href="/html/subscribe.html">Subscription</a></li>
+					<li><a href="/html/testimony.html">Testimony</a></li>
+					<li><a href="/html/learn.html">Learn</a></li>
+					<li class="mobile-auth">
+						<a href="/html/login.html">Login</a>
+					</li>
+					<li class="mobile-auth">
+						<a href="/html/signup.html">Signup</a>
+					</li>
+				</ul>
+			</nav>
+			<div class="auth-links">
+				<a href="/html/login.html">Sign In</a>
+				<a href="/html/signup.html">Sign Up</a>
+			</div>
+			<div class="hamburger-menu" onclick="toggleMenu()">&#9776;</div>
+		</header>
+		<main>
+			<div class="container">
+				<div class="col-con">
+					<img src=/static_asset/gambar4.png class="col-img" />
+				</div>
+				<div class="col-con">
+					<form
+						action="#"
+						method="post"
+						class="form-container"
+						id="form"
+					>
+						<h1 class="form-title">Sign Up</h1>
+						<div class="form-group">
+							<label for="name">Name:</label>
+							<input
+								type="text"
+								id="name"
+								name="name"
+								required
+								placeholder="enter your name here"
+							/>
+						</div>
+						<div class="form-group">
+							<label for="email">Email:</label>
+							<input
+								type="email"
+								id="email"
+								name="email"
+								required
+								placeholder="enter your email here"
+							/>
+						</div>
+						<div class="form-group">
+							<label for="password">Password:</label>
+							<input
+								type="password"
+								id="password"
+								name="password"
+								required
+								placeholder="enter your password here"
+							/>
+						</div>
+						<div class="form-group">
+							<label for="confirm_password"
+								>Confirm Password:</label
+							>
+							<input
+								type="password"
+								id="confirm_password"
+								name="confirm_password"
+								required
+								placeholder="enter your password again here"
+							/>
+						</div>
+						<div class="form-group">
+							<label for="phone_number">Phone Number:</label>
+							<input
+								type="phonenumber"
+								id="phone_number"
+								name="phone_number"
+								required
+								placeholder="enter your phone number here"
+							/>
+						</div>
+						<div class="form-group">
+							<label for="gender">Gender:</label>
+							<select id="gender" name="gender" required>
+								<option value="">Select Gender</option>
+								<option value="male">Male</option>
+								<option value="female">Female</option>
+							</select>
+						</div>
+						<div class="subscription">
+							<label for="subscription">Subscription Type:</label>
+							<select
+								id="subscription"
+								name="subscription"
+								required
+							>
+								<option value="">Select Subscription</option>
+								<option value="premium">premium</option>
+								<option value="plus">plus</option>
+								<option value="pro">pro</option>
+							</select>
+						</div>
+						<input type="submit" value="Submit" />
+					</form>
+				</div>
+			</div>
+		</main>
+		<footer>
+			<div class="footer-content">
+				<div class="col">
+					<img
+						src="/static_asset/Jenius.png"
+						class="col-img"
+						alt=""
+					/>
+					<h4>Jenius Academy</h4>
+					<span
+						>Jl. Raya Kb. Jeruk No.27, RT.1/RW.9, Kemanggisan, Kec.
+						Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota
+						Jakarta 11530</span
+					>
+				</div>
+				<div class="col">
+					<img src=/static_asset/gambar2.png class="footpic" />
+				</div>
+				<div class="col">
+					<div class="row">
+						<h2>Contact us</h2>
+					</div>
+
+					<p>jeniusacademy@gmail.com</p>
+					<p>082123921688</p>
+					<h4 class="margin30">Try Jenius Academy app for free!</h4>
+					<img
+						src="/static_asset/apstor gplay.png"
+						class="appstore"
+						alt=""
+					/>
+				</div>
+			</div>
+			<div class="footer-content copyright">
+				<span> Copyright © 2024 Kelvin Nathanael Witarsa</span>
+			</div>
+		</footer>
+
+		<script src="/js/index.js"></script>
+	</body>
+</html>
